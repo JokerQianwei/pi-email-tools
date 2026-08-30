@@ -1,0 +1,53 @@
+{
+  "name": "@qianweiyang/pi-email-tools",
+  "version": "0.1.0",
+  "description": "Lazily load Agentic Inbox email tools in Pi",
+  "license": "MIT",
+  "author": "JokerQianwei",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JokerQianwei/pi-email-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JokerQianwei/pi-email-tools/issues"
+  },
+  "homepage": "https://github.com/JokerQianwei/pi-email-tools#readme",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "email",
+    "mcp"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "extensions/email-tools/index.ts"
+    ]
+  },
+  "dependencies": {
+    "mcp-call-cli": "^0.2.1"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    },
+    "typebox": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
